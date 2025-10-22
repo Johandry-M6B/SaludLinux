@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CitasMedicas.Web", "CitasMedicas.Web\CitasMedicas.Web.csproj", "{80F2F00D-4B79-4600-B462-2982E032084A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CitasMedicas.Test", "CitasMedicas.Test\CitasMedicas.Test.csproj", "{75CBCAEC-9A46-4CA3-B3DE-F20C6FED9FAE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{80F2F00D-4B79-4600-B462-2982E032084A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80F2F00D-4B79-4600-B462-2982E032084A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80F2F00D-4B79-4600-B462-2982E032084A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80F2F00D-4B79-4600-B462-2982E032084A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75CBCAEC-9A46-4CA3-B3DE-F20C6FED9FAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75CBCAEC-9A46-4CA3-B3DE-F20C6FED9FAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75CBCAEC-9A46-4CA3-B3DE-F20C6FED9FAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75CBCAEC-9A46-4CA3-B3DE-F20C6FED9FAE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
