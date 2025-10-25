@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DdlMappings">
+    <mapping uuid="257cb5f6-6904-4bea-bed5-ffba37310ceb" name="@localhost Mapping">
+      <data-sources db="ceadae0d-0b23-45ce-88ae-92a5c211fe0a" />
+      <scope>
+        <node kind="schema" qname="CitaMedicas" />
+      </scope>
+    </mapping>
+  </component>
+</project>
