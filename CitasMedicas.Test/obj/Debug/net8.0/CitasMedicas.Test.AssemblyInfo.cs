@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CitasMedicas.Test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5ebfbe30d19b7099e2572758d185abb48e6ad97f")]
 [assembly: System.Reflection.AssemblyProductAttribute("CitasMedicas.Test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CitasMedicas.Test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -13,6 +13,11 @@ public class HomeController : Controller
         _logger = logger;
     }
 
+    public string Test()
+    {
+        return "Hola mundo";
+    }
+
     public IActionResult Index()
     {
         return View();

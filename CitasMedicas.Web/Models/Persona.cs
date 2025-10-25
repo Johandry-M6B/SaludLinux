@@ -1,26 +1,25 @@
+using System.ComponentModel.DataAnnotations;
+
 namespace CitasMedicas.Web.Models;
 
-public abstract class Persona(
-    string nombre, 
-    string apellido, 
-    string direccion, 
-    string telefono, 
-    string correo, 
-    string numeroDocumneto,
-    DateOnly Fecha)
+public abstract class Persona(Guid id, string nombre, string apellido, string dirrecion, string correo,string documento)
 {
-    public Guid Id => Guid.NewGuid();
+    [Key]
+    [StringLength(10)]
+    public string Documeto { get; set; } = documento;
+    [Required,StringLength(50)]
+    public string Nombre { get; set; } = nombre;
+    [Required,StringLength(50)]
+    public string Apellido { get; set; } = apellido;
+    [Required,StringLength(100)]
+    public string Dirrecion { get; set; } = dirrecion;
+    [Required,StringLength(100)]
+    public string Correo { get; set; } = correo;
+    [Required]
+    public Guid Id { get; set; } = id;
+    
 
-    public string Nombre => nombre;
 
-    public string Apellido => apellido;
 
-    public string Direccion => direccion;
 
-    public string Telefono => telefono;
-
-    public string Correo => correo;
-
-    public string NumeroDocumneto => numeroDocumneto;
-    public DateTime Fecha => DateTime.Now;
 }
